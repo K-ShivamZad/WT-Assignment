@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            margin: 0;
+            padding: 1rem;
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        .container {
+            padding: 2rem;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+        }
+        picture {
+            display: block;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Website</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <h2>Home</h2>
+        <p>This is the home page of our website. We offer a variety of services and products to meet your needs.</p>
+
+        <!-- Example of <picture> element -->
+        <h3>Responsive Image</h3>
+        <picture>
+            <source media="(min-width: 800px)" srcset="large-image.jpg">
+            <source media="(min-width: 400px)" srcset="medium-image.jpg">
+            <img src="small-image.jpg" alt="Responsive image showcasing different resolutions">
+        </picture>
+        
+        <!-- Example of Image Map -->
+        <h3>Interactive Workplace Image</h3>
+        <img src="https://www.w3schools.com/html/workplace.jpg" alt="Workplace" usemap="#workmap">
+        
+        <map name="workmap">
+            <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+            <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+            <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
+        </map>
+        
+    </div>
+    
+    <footer>
+        &copy; 2024 Our Website. All rights reserved.
+    </footer>
+</body>
+</html>

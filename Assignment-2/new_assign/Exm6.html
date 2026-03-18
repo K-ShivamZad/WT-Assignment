@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Navigation Bar</title>
+    <style>
+        /* Style the navigation bar */
+        .horizontal-nav {
+            background-color: brown;
+            overflow: hidden;
+            padding: 10px 0;
+            display: flex; /* Flexbox to arrange items horizontally */
+            justify-content: space-between; /* Push the search bar to the right */
+            align-items: center; /* Vertically center items */
+        }
+
+        /* Style the unordered list for links */
+        .horizontal-nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex; /* Flexbox to keep navigation links inline */
+        }
+
+        /* Style each navigation link */
+        .horizontal-nav ul li {
+            margin-right: 20px; /* Add space between links */
+        }
+
+        .horizontal-nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+        }
+
+        /* Style the search bar */
+        .search-container {
+            display: flex; /* Keep the search input and button inline */
+            align-items: center;
+        }
+
+        .horizontal-nav input[type="text"] {
+            padding: 5px;
+            font-size: 16px;
+        }
+
+        .horizontal-nav input[type="submit"] {
+            padding: 5px 10px;
+            background-color: yellow;
+            border: none;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        .horizontal-nav input[type="submit"]:hover {
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="horizontal-nav">
+        <!-- Navigation links aligned to the left -->
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#aboutus">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Search bar aligned to the right -->
+        <div class="search-container">
+            <input type="text" placeholder="Search">
+            <input type="submit" value="Search">
+        </div>
+    </div>
+
+</body>
+</html>
